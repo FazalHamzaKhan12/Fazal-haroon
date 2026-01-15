@@ -14,9 +14,9 @@
 
 - 🌱 I’m currently learning **Application Architecture · React JS · Angular · DevOps · Node JS · Software Design Pattern · Different Integration module**
 
-- 👨‍💻 All of my projects are available at [https://fazal-haroon.github.io/](https://fazal-haroon.github.io/) and [https://fazalharoon.netlify.app/](https://fazalharoon.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://fazalharoon.netlify.app/](https://fazalharoon.netlify.app/) and [https://fazal-haroon.github.io/](https://fazal-haroon.github.io/)
 
-- 📝 I regularly write articles on [https://fazaltuts4u.blogspot.com/](https://fazaltuts4u.blogspot.com/) and this is my Youtube Channel [https://www.youtube.com/@fazaltechworld](https://www.youtube.com/@FazalTechWorld))
+- 📝 This is my Youtube Channel [https://www.youtube.com/@fazaltechworld](https://www.youtube.com/@FazalTechWorld))
 
 - 💬 Ask me about **Java · SpringBoot · Rest API · SOAP · Integration · React Js · Angular · Security · JWT · Application Architecure · MyBatis · Hibernate · JPA · Database · Docker · K8s · CI/CD**
 
