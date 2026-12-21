@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/fazalharoon/"><img src="https://img.shields.io/badge/LinkedIn-fazalharoon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://fazalharoon.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-fazalharoon.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_TechWorld_(24K%2B)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal TechWorld"></a>
+  <a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_TechWorld_(24.4K%2B)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal TechWorld"></a>
   <a href="mailto:fazal.haroon01@gmail.com"><img src="https://img.shields.io/badge/Email-fazal.haroon01-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/Fazal-haroon"><img src="https://img.shields.io/github/followers/Fazal-haroon?style=for-the-badge&logo=github&color=238636" alt="GitHub followers"></a>
 </p>
@@ -31,14 +31,14 @@
     <td align="center"><h2>5+ Yrs</h2>Enterprise Full-Stack<br>Engineering</td>
     <td align="center"><h2>$5–10B</h2>Infrastructure ERP<br>Contract Workflows</td>
     <td align="center"><h2>10K+</h2>Employees Secured<br>with TOTP MFA</td>
-    <td align="center"><h2>24K+</h2>YouTube<br>Subscribers</td>
+    <td align="center"><h2>24.4K+</h2>YouTube<br>Subscribers</td>
   </tr>
 </table>
 
 <div align="center">
 
 <!--START_SECTION:numbers-->
-**19** GitHub followers · **90** public repos · **123** stars · **14** forks
+**19** GitHub followers · **90** public repos · **123** stars · **15** forks
 <!--END_SECTION:numbers-->
 
 </div>
