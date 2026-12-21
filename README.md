@@ -2,90 +2,104 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Fazal Haroon: Senior Full-Stack Java & Angular Engineer. 5+ years experience building distributed financial and ERP platforms.">
+    <img src="assets/banner-dark.svg" alt="Fazal Haroon: Senior Full-Stack Java & Angular Engineer. 5+ years experience designing distributed financial and ERP platforms.">
   </picture>
 </a>
 
 <p align="center">
   <a href="https://linkedin.com/in/fazalharoon/"><img src="https://img.shields.io/badge/LinkedIn-fazalharoon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://fazalharoon.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-fazalharoon.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_TechWorld_(24.4K%2B)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal TechWorld"></a>
-  <a href="mailto:fazal.haroon01@gmail.com"><img src="https://img.shields.io/badge/Email-fazal.haroon01-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Fazal-haroon"><img src="https://img.shields.io/github/followers/Fazal-haroon?style=for-the-badge&logo=github&color=238636" alt="GitHub followers"></a>
+  <a href="https://fazalharoon.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-fazalharoon.netlify.app-0F766E?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:fazal.haroon01@gmail.com"><img src="https://img.shields.io/badge/Email-fazal.haroon01@gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
+  <a href="https://github.com/Fazal-haroon"><img src="https://img.shields.io/github/followers/Fazal-haroon?style=for-the-badge&logo=github&color=2563EB" alt="GitHub followers"></a>
+  <img src="https://img.shields.io/badge/Relocating_to-Germany_(EU_Blue_Card)-059669?style=for-the-badge" alt="Relocating to Germany">
 </p>
 
-<h3 align="center">Senior Full-Stack Java &amp; Angular Engineer &nbsp;·&nbsp; Distributed Systems, Microservices &amp; Enterprise ERP 🚀</h3>
+<p align="center">
+  <b>Senior Full-Stack Engineer (Java / Spring Boot / Angular)</b> with <b>5+ years</b> of experience architecting, scaling, and operating mission-critical <b>distributed financial &amp; ERP platforms</b> end-to-end — from event-driven microservices and cloud infrastructure to production Angular UIs.
+</p>
 
-## 🚀 What I'm doing now
+---
 
-- 🏗️ **Senior Full-Stack Engineer at Almabani General Contractors (Jeddah, KSA)**: Architecting event-driven procurement & financial microservices (**Java 17, Spring Boot, Spring Cloud, Angular 15+**) supporting **$5–10 billion** infrastructure projects
-- ⚡ **Platform Modernization & Scale**: Designing distributed financial workflows, centralized Spring Cloud Config with DR backup, Redis caching, AWS EFS migrations, and zero-downtime GitHub Actions CI/CD
-- 🔐 **Enterprise Security & Quality**: Rolling out TOTP-based MFA for **10,000+ employees**, raising automated test coverage from **45% → 75%**, and mentoring **5 junior engineers & 3 interns**
-- 🌍 **Relocating to Germany**: Actively targeting **Senior Full-Stack / Software Engineer** roles in Germany (EU Blue Card / Opportunity Card ready)
-- 🎥 **Tech Educator at [Fazal TechWorld](https://www.youtube.com/@FazalTechWorld)**: Sharing programming tutorials and mentoring **24K+ subscribers** on YouTube
+## Measurable Production Impact
 
-## 📈 Impact
-
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td align="center"><h2>5+ Yrs</h2>Enterprise Full-Stack<br>Engineering</td>
-    <td align="center"><h2>$5–10B</h2>Infrastructure ERP<br>Contract Workflows</td>
-    <td align="center"><h2>10K+</h2>Employees Secured<br>with TOTP MFA</td>
-    <td align="center"><h2>24.4K+</h2>YouTube<br>Subscribers</td>
+    <td align="center" width="25%"><h2>5+ Years</h2>Production Full-Stack &amp;<br>Distributed Systems</td>
+    <td align="center" width="25%"><h2>$5–10B</h2>Infrastructure ERP<br>Contract Workflows</td>
+    <td align="center" width="25%"><h2>10,000+</h2>Users Secured with<br>TOTP MFA &amp; CI/CD</td>
+    <td align="center" width="25%"><h2>40% Faster</h2>Financial Processing &amp;<br>30–40% Lower Latency</td>
   </tr>
 </table>
 
 <div align="center">
 
 <!--START_SECTION:numbers-->
-**19** GitHub followers · **90** public repos · **123** stars · **15** forks
+**19** GitHub followers · **90** public repos · **123** total stars · **15** forks
 <!--END_SECTION:numbers-->
 
 </div>
 
-## 🏆 Engineering Highlights & Enterprise Delivery
+---
 
-- 📦 **Event-Driven Procurement Platform**: Delivered 5 asynchronous microservices (Purchase Request → RFQ → Bid Comparison → PO → Delivery Note) + Angular 15+ UI
-- 💳 **Distributed Financial Ecosystem**: Integrated Bank Guarantees, Loans, and Letters of Credit — cut transaction processing time by **40%** and monthly closing workload by **40 hrs/month**
-- 📊 **Korn-Ferry Performance Portal**: Built assessment platform for **3,500+ employees**, cutting appraisal cycles from **6 weeks → 2 weeks** with real-time KPI dashboards for 50 department heads
-- 🛡️ **Reliability & Performance**: Reduced DR switchover time by **~90%**, improved API latency by **30–40%** (N+1 fixes, indexing, Redis), and migrated **~35 GB** of PDFs to encrypted AWS EFS
-- 🎓 **Certifications & Education**: BS Computer Science (**UET Peshawar**) · **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** · Member, Saudi Council of Engineers (SCE)
+## Production Systems & Architecture
 
-## 🛠️ Flagship open source
+| System | Architecture & Engineering Scope | Measurable Outcome |
+| --- | --- | --- |
+| **Event-Driven Procurement Platform** *(AlmaERP)* | Architected **5 asynchronous Spring Boot microservices** + **Angular 15+** UI covering `PR → RFQ → Bid Comparison → PO → Delivery Note` | Powers high-value contract workflows for **$5–10B** infrastructure projects |
+| **Distributed Financial Ecosystem** | Built async microservices integrating **Bank Guarantees, Loans, and Letters of Credit** with transactional consistency + executive dashboards | **40% faster** transaction processing · **40 hrs/month** saved in financial closing |
+| **Korn-Ferry Performance Portal** | End-to-end **Spring Boot + Angular 15+** assessment platform with real-time KPI analytics for **50 department heads** | Serves **3,500+ employees** · cut appraisal cycle from **6 weeks → 2 weeks** |
+| **Cloud, DR & Performance Modernization** | Centralized **Spring Cloud Config + DR**, **Redis** caching, N+1 SQL optimization, **AWS EFS** migration, and **GitHub Actions** zero-downtime CI/CD | **~90% faster** DR switchover · **~35 GB** PDFs migrated to encrypted EFS · **30–40%** faster APIs · **45% → 75%** test coverage |
+| **Enterprise Security & Tech Leadership** | Rolled out **TOTP-based MFA**, RBAC (`@PreAuthorize`), and automated dependency scanning; led code reviews & mentorship | Secured **10,000+ users** · mentored **5 junior engineers & 3 interns** (**50%** faster PR turnaround) |
 
-<!--START_SECTION:projects-->
-| Project | What it is | ⭐ Stars | 🍴 Forks |
-| --- | --- | ---: | ---: |
-| [**microservice-spring-boot**](https://github.com/Fazal-haroon/microservice-spring-boot) | Distributed microservices architecture built with Spring Boot and Spring Cloud | 2 | 1 |
-| [**spring-boot-security-jwt**](https://github.com/Fazal-haroon/spring-boot-security-jwt) | Production-ready authentication & authorization using Spring Security and JWT | 2 | 1 |
-| [**spring-boot-resilience4j**](https://github.com/Fazal-haroon/spring-boot-resilience4j) | Fault-tolerant microservices with circuit breakers, retries, and Resilience4j | 2 | 1 |
-| [**spring-boot-postgresqlDocker**](https://github.com/Fazal-haroon/spring-boot-postgresqlDocker) | Containerized Spring Boot & PostgreSQL backend with Docker Compose | 2 | 1 |
-| [**docker-jenkins-integration-sample**](https://github.com/Fazal-haroon/docker-jenkins-integration-sample) | Automated CI/CD pipeline integrating Docker containers with Jenkins | 2 | 1 |
-| [**fullstack-eCommerce**](https://github.com/Fazal-haroon/fullstack-eCommerce) | Full-stack eCommerce platform built with Angular, TypeScript, and Spring Boot | 1 | 0 |
-<!--END_SECTION:projects-->
+---
 
-<sub>Stars and forks refresh automatically every day.</sub>
+## Career Progression
 
-## 🎥 Programming & Tech on YouTube
+| Role | Organization | Location | Period | Core Focus |
+| --- | --- | --- | --- | --- |
+| **Senior Full-Stack Engineer** | Almabani General Contractors | Jeddah, KSA | `08/2024 – Present` | Event-driven microservices, financial/ERP architecture, AWS, CI/CD, security, mentoring |
+| **Full-Stack Engineer** | Almabani General Contractors | Jeddah, KSA | `07/2023 – 08/2024` | 10+ ERP modules (zero-data-loss migration), Angular 15+ UIs, SQL tuning (**+35%** perf), Spring Boot CMS |
+| **Java Software Engineer** | Million Soft Technology | Dubai, UAE | `07/2022 – 06/2023` | Microservices backend (*TiTalk*), **GlobalPay Payment Gateway** (Spring Boot + Angular), API design docs |
+| **Java Developer · DevOps / Support** | siParadigm Diagnostic Informatics | Islamabad, PK | `08/2021 – 09/2022` | U.S. healthcare Lab Management System (Java EE/Spring Boot), HL7/Mirth Connect, Linux, Jenkins CI/CD |
 
-<!--START_SECTION:videos-->
-<h4>🔥 Popular on @FazalTechWorld (24K+ Programming &amp; Tech Channel)</h4>
-<table>
-<tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=AR0rTjRFnDk"><img src="https://i.ytimg.com/vi/AR0rTjRFnDk/mqdefault.jpg" width="250" alt="Best Free Live Wallpapers for Windows 10 &amp; 11 | PC Ko Premium Look Do"></a><br><a href="https://www.youtube.com/watch?v=AR0rTjRFnDk"><sub><b>Best Free Live Wallpapers for Windows 10 &amp; 11 | PC Ko Prem...</b></sub></a><br><sub>🔥 228K+ views</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=qtA7kg0Z1KY"><img src="https://i.ytimg.com/vi/qtA7kg0Z1KY/mqdefault.jpg" width="250" alt="Top 8 Best IDEs for C/C++ Programming | IDE &amp; Text Editors Compared"></a><br><a href="https://www.youtube.com/watch?v=qtA7kg0Z1KY"><sub><b>Top 8 Best IDEs for C/C++ Programming | IDE &amp; Text Editors...</b></sub></a><br><sub>🔥 112K+ views</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=1DffTvxBpPg"><img src="https://i.ytimg.com/vi/1DffTvxBpPg/mqdefault.jpg" width="250" alt="How to Install Eclipse IDE for C/C++ on Windows 10 &amp; 11 | Complete Guide"></a><br><a href="https://www.youtube.com/watch?v=1DffTvxBpPg"><sub><b>How to Install Eclipse IDE for C/C++ on Windows 10 &amp; 11 | ...</b></sub></a><br><sub>🔥 110K+ views</sub></td></tr>
-</table>
-<!--END_SECTION:videos-->
+---
 
-<p align="center"><a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><b>▶ Subscribe to Fazal TechWorld</b></a></p>
-
-## 🧰 Toolbox
+## Technical Architecture & Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,laravel,py,fastapi&theme=dark" alt="Backend and Architecture"><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,laravel,py,fastapi&theme=dark" alt="Backend and Distributed Systems"><br>
   <img src="https://skillicons.dev/icons?i=angular,ts,js,react,html,css,sass&theme=dark" alt="Frontend and Mobile"><br>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,aws,docker,kubernetes,githubactions,jenkins,nginx,gradle,linux&theme=dark" alt="Data, Cloud, and DevOps">
 </p>
 
-## 📊 Contribution graph, played back by a snake
+| Domain | Technologies & Practices |
+| --- | --- |
+| **Backend & Distributed Systems** | Java (17/11/8), Spring Boot 3, Spring Cloud, Spring Security, JPA/Hibernate, MyBatis, REST/SOAP, Apache Kafka, Event-Driven & Async Architecture, Laravel (PHP 8), Python (FastAPI) |
+| **Frontend & Mobile** | Angular (15+), TypeScript, RxJS, NgRx, Angular Material, React, JavaScript, Ionic 6 / Capacitor 4 (iOS & Android), JavaFX 8 |
+| **Data & Performance** | MySQL, Oracle SQL, PostgreSQL, Redis, Caffeine Cache, Query Optimization & Indexing, Schema Migrations, JasperReports, Apache POI |
+| **Cloud, DevOps & Security** | AWS (EC2, S3, EFS, ELB, CloudFront, ECR, CodeBuild, Secrets Manager), Docker, Kubernetes, GitHub Actions, Jenkins, nginx, Linux, JWT, TOTP 2FA, RBAC, Pen-Test Remediation |
+| **Quality & AI Engineering** | JUnit, Mockito, Integration Testing, Postman, Bugsnag, Technical Design Docs (ADRs, Runbooks), Anthropic Claude API & Claude Code |
+
+---
+
+## Selected Open-Source & Reference Implementations
+
+<!--START_SECTION:projects-->
+| Repository | Architecture / Purpose | Stack | ⭐ | 🍴 |
+| --- | --- | --- | ---: | ---: |
+| [**microservice-spring-boot**](https://github.com/Fazal-haroon/microservice-spring-boot) | Distributed microservices reference architecture with Spring Boot & Spring Cloud | `Java · Spring Cloud` | 2 | 1 |
+| [**spring-boot-security-jwt**](https://github.com/Fazal-haroon/spring-boot-security-jwt) | Stateless JWT authentication & role-based authorization with Spring Security | `Java · Security` | 2 | 1 |
+| [**spring-boot-resilience4j**](https://github.com/Fazal-haroon/spring-boot-resilience4j) | Fault-tolerant microservices using circuit breakers, retries & rate limiters | `Java · Resilience4j` | 2 | 1 |
+| [**spring-boot-postgresqlDocker**](https://github.com/Fazal-haroon/spring-boot-postgresqlDocker) | Containerized Spring Boot & PostgreSQL backend with Docker Compose | `Java · Docker` | 2 | 1 |
+| [**docker-jenkins-integration-sample**](https://github.com/Fazal-haroon/docker-jenkins-integration-sample) | Automated CI/CD build & container deployment pipeline with Docker & Jenkins | `Docker · Jenkins` | 2 | 1 |
+| [**fullstack-eCommerce**](https://github.com/Fazal-haroon/fullstack-eCommerce) | End-to-end full-stack eCommerce platform with Angular frontend & Spring Boot API | `Angular · Spring Boot` | 1 | 0 |
+<!--END_SECTION:projects-->
+
+<sub>Repository metrics refresh automatically via GitHub Actions.</sub>
+
+---
+
+## Contribution Activity
 
 <p align="center">
   <picture>
@@ -95,15 +109,25 @@
   </picture>
 </p>
 
-## 🤝 Work with me
+---
 
-- 📧 **Direct Inquiries:** [fazal.haroon01@gmail.com](mailto:fazal.haroon01@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/fazalharoon](https://www.linkedin.com/in/fazalharoon/)
-- 🌐 **Portfolio:** [fazalharoon.netlify.app](https://fazalharoon.netlify.app/) · [fazal-haroon.github.io](https://fazal-haroon.github.io/)
-- 🎥 **YouTube:** [Fazal TechWorld (24K+)](https://www.youtube.com/@FazalTechWorld)
+## Education, Certifications & Community
+
+- **B.Sc. in Computer Science** — University of Engineering & Technology (UET), Peshawar *(CGPA: 3.35 / 4.0)*
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** · Member, **Saudi Council of Engineers (SCE)**
+- **Tech Community & Mentoring** — Co-creator of [Fazal TechWorld](https://www.youtube.com/@FazalTechWorld) (**24K+ subscribers**), former Google Developer Student Club Member & Volunteer Teaching Assistant (C++, Java, Android)
 
 ---
 
+## Open to Senior Opportunities in Germany
+
+| Detail | Information |
+| --- | --- |
+| **Target Roles** | Senior Full-Stack Engineer · Senior Java / Spring Boot Backend Engineer · Software Engineer |
+| **Location & Visa** | Relocating from Jeddah, KSA → **Germany** · Eligible for **EU Blue Card** & **Opportunity Card (Chancenkarte)** |
+| **Availability & Languages** | 60-day notice period · **English (B2 – Professional)** · **German (A1, actively studying toward B1)** |
+| **Direct Contact** | [fazal.haroon01@gmail.com](mailto:fazal.haroon01@gmail.com) · [LinkedIn](https://linkedin.com/in/fazalharoon/) · [Portfolio](https://fazalharoon.netlify.app/) |
+
 <p align="center">
-  <sub>🔄 Sections above refresh daily via GitHub Actions · Open to Senior Full-Stack roles in Germany 🇩🇪</sub>
+  <sub>Metrics and banner update automatically via GitHub Actions.</sub>
 </p>
